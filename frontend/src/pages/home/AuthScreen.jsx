@@ -15,8 +15,13 @@ const AuthScreen = () => {
 		<div className='hero-bg relative'>
 			{/* Navbar */}
 			<header className='max-w-6xl mx-auto flex items-center justify-between p-4 pb-10'>
-				<img src='/netflix-logo.png' alt='Netflix Logo' className='w-32 md:w-52' />
-				<Link to={"/login"} className='text-white bg-red-600 py-1 px-2 rounded'>
+				<div className='flex items-center gap-4'>
+					<img src='/netflix-logo.png' alt='Netflix Logo' className='w-32 md:w-52' />
+					<a href='https://www.themoviedb.org/' target='_blank' rel='noreferrer' aria-label='The Movie Database (TMDB)'>
+						<img src='https://www.themoviedb.org/assets/v4/logos/v2/blue_square_1-5bdc75aaebeb75dc7ae79426ddd9be3b2be1e342510f8202baf6bffa71d7f5c4.svg' alt='The Movie Database (TMDB)' className='h-8 w-8 md:h-10 md:w-10' />
+					</a>
+				</div>
+				<Link to={"/login"} className='text-white bg-[#01b4e4] hover:bg-[#0d253f] py-1 px-2 rounded'>
 					Sign In
 				</Link>
 			</header>
@@ -35,7 +40,7 @@ const AuthScreen = () => {
 						value={email}
 						onChange={(e) => setEmail(e.target.value)}
 					/>
-					<button className='bg-red-600 text-xl lg:text-2xl px-2 lg:px-6 py-1 md:py-2 rounded flex justify-center items-center'>
+					<button className='bg-[#01b4e4] hover:bg-[#0d253f] text-xl lg:text-2xl px-2 lg:px-6 py-1 md:py-2 rounded flex justify-center items-center'>
 						Get Started
 						<ChevronRight className='size-8 md:size-10' />
 					</button>
@@ -91,7 +96,7 @@ const AuthScreen = () => {
 								<div className=' flex justify-between items-center w-full'>
 									<div className='flex flex-col gap-0'>
 										<span className='text-md lg:text-lg font-bold'>Stranger Things</span>
-										<span className='text-sm text-blue-500'>Downloading...</span>
+										<span className='text-sm text-[#01b4e4]'>Downloading...</span>
 									</div>
 
 									<img src='/download-icon.gif' alt='' className='h-12' />

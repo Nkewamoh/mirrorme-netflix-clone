@@ -11,6 +11,7 @@ import { Loader } from "lucide-react";
 import SearchPage from "./pages/SearchPage";
 import SearchHistoryPage from "./pages/SearchHistoryPage";
 import NotFoundPage from "./pages/404";
+import FreeClassicsPage from "./pages/FreeClassicsPage";
 
 function App() {
 	const { user, isCheckingAuth, authCheck } = useAuthStore();
@@ -23,7 +24,7 @@ function App() {
 		return (
 			<div className='h-screen'>
 				<div className='flex justify-center items-center bg-black h-full'>
-					<Loader className='animate-spin text-red-600 size-10' />
+					<Loader className='animate-spin text-[#01b4e4] size-10' />
 				</div>
 			</div>
 		);
@@ -38,6 +39,7 @@ function App() {
 				<Route path='/watch/:id' element={user ? <WatchPage /> : <Navigate to={"/login"} />} />
 				<Route path='/search' element={user ? <SearchPage /> : <Navigate to={"/login"} />} />
 				<Route path='/history' element={user ? <SearchHistoryPage /> : <Navigate to={"/login"} />} />
+				<Route path='/free-classics' element={user ? <FreeClassicsPage /> : <Navigate to={"/login"} />} />
 				<Route path='/*' element={<NotFoundPage />} />
 			</Routes>
 			<Footer />

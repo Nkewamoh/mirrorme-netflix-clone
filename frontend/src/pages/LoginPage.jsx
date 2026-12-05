@@ -55,8 +55,8 @@ const LoginPage = () => {
 						</div>
 
 						<button
-							className='w-full py-2 bg-red-600 text-white font-semibold rounded-md
-							hover:bg-red-700
+							className='w-full py-2 bg-[#01b4e4] text-white font-semibold rounded-md
+							hover:bg-[#0d253f]
 						'
 							disabled={isLoggingIn}
 						>
@@ -65,7 +65,7 @@ const LoginPage = () => {
 					</form>
 					<div className='text-center text-gray-400'>
 						Don't have an account?{" "}
-						<Link to={"/signup"} className='text-red-500 hover:underline'>
+						<Link to={"/signup"} className='text-[#01b4e4] hover:underline'>
 							Sign Up
 						</Link>
 					</div>
