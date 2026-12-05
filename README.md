@@ -1,6 +1,7 @@
 <h1 align="center">MERN Netflix Clone 🎬</h1>
 
-![Uploading Screenshot (88).png…]()
+<img width="1920" height="898" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/11b016f9-4a2c-4111-b270-dc4e7fe29d17" />
+
 
 
 ## Credits
