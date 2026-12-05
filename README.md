@@ -8,7 +8,7 @@
 
 Bootcamp source: Burak Gomez at Codesistency.
 
-About This Course:
+About This project:
 
 -   ⚛️ Tech Stack: React.js, Node.js, Express.js, MongoDB, Tailwind (Codesistency Bootcamp project)
 -   🔐 Authentication with JWT
