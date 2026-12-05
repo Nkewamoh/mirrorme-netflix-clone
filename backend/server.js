@@ -25,13 +25,14 @@ app.use("/api/v1/movie", protectRoute, movieRoutes);
 app.use("/api/v1/tv", protectRoute, tvRoutes);
 app.use("/api/v1/search", protectRoute, searchRoutes);
 app.use("/api/v1/free-classics", protectRoute, freeClassicsRoutes);
+if (process.env.NODE_ENV === "production") {
+  const frontendDistPath = path.join(__dirname, "frontend", "dist");
 
-if (ENV_VARS.NODE_ENV === "production") {
-	app.use(express.static(path.join(__dirname, "/frontend/dist")));
+  app.use(express.static(frontendDistPath));
 
-	app.get("*", (req, res) => {
-		res.sendFile(path.resolve(__dirname, "frontend", "dist", "index.html"));
-	});
+  app.get("/{*splat}", (req, res) => {
+    res.sendFile(path.join(frontendDistPath, "index.html"));
+  });
 }
 
 app.listen(PORT, () => {
